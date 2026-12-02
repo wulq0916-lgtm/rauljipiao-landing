@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.18.2"},"description":"Landing page for RaulJipiao_bot flight price alerts","main":"server.js","name":"rauljipiao-landing","scripts":{"start":"node server.js"},"version":"1.0.0"}

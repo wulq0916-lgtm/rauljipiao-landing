@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>机票提醒 Bot — 降价就通知你</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 0; background: #f6f8fb; color: #1a1a1a; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.35; margin: 0 0 12px; }
+  p { font-size: 16px; line-height: 1.7; color: #444; }
+  .cta { display: inline-block; margin: 24px 0 8px; padding: 14px 28px; background: #229ED9; color: #fff; text-decoration: none; border-radius: 12px; font-size: 18px; font-weight: 600; }
+  .cta:hover { background: #1b8ac0; }
+  .card { background: #fff; border-radius: 16px; padding: 20px 22px; margin-top: 28px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+  .card h2 { font-size: 18px; margin: 0 0 10px; }
+  .card ul { margin: 0; padding-left: 20px; line-height: 1.9; color: #333; }
+  .price { font-size: 15px; color: #666; }
+  .price b { color: #1a1a1a; }
+  .foot { margin-top: 32px; font-size: 13px; color: #999; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>✈️ 机票降价，Telegram 第一时间提醒你</h1>
+  <p>盯着一条航线等降价？不用每天自己刷。把航线交给 Bot，每天自动查价，降价就发提醒，点开链接去 Google Flights 核实下单。</p>
+  <a class="cta" href="https://t.me/RaulJipiao_bot">在 Telegram 打开 @RaulJipiao_bot</a>
+  <p class="price">免费版：1 条航线，每天查 1 次。付费版（即将推出）：<b>350 Stars/月</b>，最多 5 条航线，每天查 2 次。</p>
+
+  <div class="card">
+    <h2>怎么用</h2>
+    <ul>
+      <li>打开 Bot，点 /add，按提示发航线（出发、到达、日期）</li>
+      <li>/list 查看你盯的航线，/remove 撤掉已订的</li>
+      <li>/status 看你的使用情况</li>
+      <li>降价提醒只发：航线、新价、旧价、Google Flights 链接</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>价格是快照价</h2>
+    <ul>
+      <li>价格来自 Google Flights，约 15–30 分钟延迟</li>
+      <li>闪降经常撑不过一天，看到提醒请先去 Google Flights 重核再下单</li>
+      <li>Bot 只报价格、不出票，下单在航空公司或 Google Flights 完成</li>
+    </ul>
+  </div>
+
+  <p class="foot">RaulJipiao_bot · 机票提醒 · 免费 1 条航线起用</p>
+</div>
+</body>
+</html>
